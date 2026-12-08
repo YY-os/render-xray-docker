@@ -1,0 +1,14 @@
+proxies:
+  - name: Enzonic-FR
+    type: socks5
+    server: fr31.enzonic.com
+    port: 25935
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - Enzonic-FR
+
+rules:
+  - MATCH,PROXY
